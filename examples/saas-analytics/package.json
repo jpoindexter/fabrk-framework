@@ -14,7 +14,7 @@
     "@fabrk/components": "workspace:*",
     "@fabrk/core": "workspace:*",
     "@fabrk/design-system": "workspace:*",
-    "next": "^15.1.5",
+    "next": "^16.2.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "lucide-react": "^0.344.0"

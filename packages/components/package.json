@@ -70,7 +70,7 @@
     "cmdk": "^1.0.4",
     "date-fns": "^4.1.0",
     "input-otp": "^1.4.1",
-    "lucide-react": "^0.344.0",
+    "lucide-react": "^1.0.1",
     "prism-react-renderer": "^2.4.1",
     "react-day-picker": "^9.5.5",
     "react-hook-form": "^7.56.1",

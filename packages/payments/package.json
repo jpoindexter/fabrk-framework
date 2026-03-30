@@ -40,7 +40,7 @@
     "@types/node": "^22.0.0",
     "stripe": "^17.0.0",
     "tsup": "^8.0.1",
-    "typescript": "^5.3.3"
+    "typescript": "^6.0.2"
   },
   "author": "Jason Poindexter",
   "keywords": [

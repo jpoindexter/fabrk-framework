@@ -30,7 +30,7 @@
     "@aws-sdk/client-bedrock-runtime": "^3.500.0",
     "@google/generative-ai": "^0.24.0",
     "openai": "^4.28.0",
-    "ws": "^8.0.0"
+    "ws": "^8.20.1"
   },
   "peerDependenciesMeta": {
     "@anthropic-ai/sdk": {
@@ -59,7 +59,7 @@
     "tsup": "^8.0.1",
     "typescript": "^5.3.3",
     "vitest": "^3.0.0",
-    "ws": "^8.0.0"
+    "ws": "^8.20.1"
   },
   "author": "Jason Poindexter",
   "keywords": [
